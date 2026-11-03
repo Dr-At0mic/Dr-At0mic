@@ -8,7 +8,7 @@
 <p align="center"><b>Anandhu Suresh (Dr_Atomic)</b> · Full-stack engineer · multi-tenant SaaS, secure APIs, Flutter &amp; practical AI, from database to phone</p>
 <p align="center"><a href="https://dr-at0mic.github.io/">dr-at0mic.github.io</a> &nbsp;·&nbsp; <a href="mailto:anandhu2suresh797@gmail.com">anandhu2suresh797@gmail.com</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/anandhu-suresh-9908ab19a/">LinkedIn</a></p>
 
-**In focus.** I build software end to end: databases, APIs, web and mobile apps, ML models and the AWS they run on. By day it's multi-tenant SaaS at Siga Infotech; by night it's free, open-source tools like OG Converter, README Templates and PhoneInput. If they save you time, you can [sponsor my work 💖](https://github.com/sponsors/Dr-At0mic).
+**In focus.** I build software end to end: databases, APIs, web and mobile apps, ML models and the AWS they run on. By day it's multi-tenant SaaS at Siga Infotech; by night it's free, open-source tools like OG Converter, README Templates and PhoneInput. If they save you time, you can [sponsor me on GitHub 💖](https://github.com/sponsors/Dr-At0mic) or [buy me a coffee ☕](https://buymeacoffee.com/anandhu.suresh).
 
 **Currently hyperfocused on:** shipping FloatPro's HR & payroll suite, and getting my apps onto the Microsoft Store and Google Play
 
@@ -17,7 +17,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-signal-dark.svg">
-  <img alt="The last 365 days as a seismograph: 143 contributions on 26 active days, biggest hyperfocus episode 2 days and 63 contributions. Longest streak 6 days, 46 stars, 8 followers, 5 years on GitHub. Languages: C# 41%, JavaScript 18%, Dart 14%, Kotlin 9%, TypeScript 8%." src="./assets/adhd-signal-light.svg" width="100%">
+  <img alt="The last 365 days as a seismograph: 144 contributions on 27 active days, biggest hyperfocus episode 2 days and 63 contributions. Longest streak 6 days, 46 stars, 8 followers, 5 years on GitHub. Languages: C# 41%, JavaScript 18%, Dart 14%, Kotlin 9%, TypeScript 8%." src="./assets/adhd-signal-light.svg" width="100%">
 </picture>
 </p>
 
